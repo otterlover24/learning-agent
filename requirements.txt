@@ -1,0 +1,31 @@
+# Azure AI & Identity
+azure-ai-projects
+azure-identity
+azure-search-documents
+
+# Microsoft Agent Framework (MAF) - latest
+# OpenAIChatClient targets the Azure OpenAI Responses API (v1 endpoint) by default.
+agent-framework>=1.10.0
+agent-framework-foundry>=1.10.0
+agent-framework-openai>=1.10.0
+a2a-sdk
+
+# Model Context Protocol
+mcp[cli]
+
+# OpenAI - Responses API requires >=1.108.1
+openai>=1.108.1
+
+# Data & Utilities
+httpx
+ipykernel
+nest-asyncio
+numpy
+pandas
+pillow
+python-dotenv
+uvicorn
+
+# Lesson 18 - Securing AI Agents with cryptographic receipts
+jcs
+pynacl
