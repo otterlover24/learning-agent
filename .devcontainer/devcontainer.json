@@ -26,7 +26,8 @@
         "ms-dotnettools.dotnet-interactive-vscode",
         "openai.chatgpt",
         "MarkShawn2020.better-copy-path-with-lines",
-        "bierner.markdown-mermaid"
+        "bierner.markdown-mermaid",
+        "mhutchie.git-graph"
       ]
     }
   }
